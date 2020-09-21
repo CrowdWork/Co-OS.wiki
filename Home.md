@@ -1,6 +1,12 @@
 Welcome to the Co-OS wiki!
 
-Creating Your Own Online Platform on the CrowdWork.Coop Network
+Co-Creating a Cooperative Environment for Digital and Economic Sovereignty
+
+
+
+
+
+
 
 Resources:
 Platform Governance -
